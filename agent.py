@@ -17,7 +17,7 @@ from dataclasses import dataclass, field
 import numpy as np
 import pandas as pd
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.8-flash"
 TIERS = ["Critical", "Defaulter", "At risk", "Safe", "Insufficient data"]
 TIER_COLORS = {
     "Critical": "#ef4444",
